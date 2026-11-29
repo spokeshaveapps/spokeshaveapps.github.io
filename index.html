@@ -1,14 +1,335 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Spokeshave Apps — small, private apps</title>
-<style>body{margin:0;font:16px/1.6 system-ui,sans-serif;color-scheme:light dark}main{max-width:720px;margin:0 auto;padding:40px 20px}</style>
-</head><body><main>
-<h1>Spokeshave Apps</h1>
-<p>Small, private apps that do one job well and keep your data on your phone.</p>
-<h2>Apps</h2>
-<ul><li><strong>Whittle</strong> — make any photo fit a size limit, on your device. <a href="whittle/privacy/">Privacy policy</a></li>
-<li><strong>Chiselmark</strong> — scan and create QR codes and barcodes, on your device. <a href="chiselmark/privacy/">Privacy policy</a></li>
-<li><strong>Arcade Attic</strong> — 66 retro games that play offline, alone or with friends nearby. <a href="arcadeattic/privacy/">Privacy policy</a></li>
-<li><strong>Hum &amp; Drum</strong> — toy piano, drums, tabla and more for little hands, no ads. <a href="humanddrum/privacy/">Privacy policy</a></li></ul>
-<p>Contact: <a href="mailto:spokeshaveapps@gmail.com">spokeshaveapps@gmail.com</a></p>
-</main></body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spokeshave Apps · Small, carefully made Android apps</title>
+<meta name="description" content="Spokeshave Apps is an independent Android studio making small, private apps: Whittle, Chiselmark, Arcade Attic, and calm, ad-free apps for children.">
+<meta name="theme-color" content="#14100d">
+<link rel="canonical" href="https://spokeshaveapps.github.io/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Spokeshave Apps">
+<meta property="og:description" content="Small, carefully made Android apps. Offline first, no accounts, pay once.">
+<meta property="og:url" content="https://spokeshaveapps.github.io/">
+<meta property="og:image" content="https://spokeshaveapps.github.io/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="assets/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"Spokeshave Apps","url":"https://spokeshaveapps.github.io/","email":"spokeshaveapps@gmail.com","logo":"https://spokeshaveapps.github.io/favicon.svg"}
+</script>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<div class="loader" aria-hidden="true">
+  <svg class="loader__curl" viewBox="0 0 120 120"><path d="M14 92 C 40 92, 70 92, 86 74 C 104 54, 96 22, 70 20 C 46 18, 36 44, 52 56 C 64 65, 80 54, 74 42"/></svg>
+  <div class="loader__word"><span>Spokeshave</span></div>
+</div>
+
+<div class="progress" aria-hidden="true"></div>
+<div class="cursor" aria-hidden="true"><div class="cursor__ring"><span class="cursor__label">View</span></div><div class="cursor__dot"></div></div>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="nav" id="top">
+  <a class="nav__brand" href="#top" aria-label="Spokeshave Apps home">
+    <img src="assets/logo.svg" alt="" width="34" height="34">
+    <span>Spokeshave<em>Apps</em></span>
+  </a>
+  <nav class="nav__links" aria-label="Main">
+    <a href="#apps">Apps</a>
+    <a href="#bench">Showcase</a>
+    <a href="#craft">How we build</a>
+    <a class="nav__cta magnetic" href="#contact">Say hello</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero">
+  <canvas class="hero__grain" aria-hidden="true"></canvas>
+  <div class="hero__orbit" aria-hidden="true">
+    <img class="float" style="--x:58%;--y:13%;--d:0s;--s:1.05" data-depth="0.6" src="assets/img/whittle-icon.webp" alt="">
+    <img class="float" style="--x:88%;--y:12%;--d:-2s;--s:.9" data-depth="1.1" src="assets/img/arcadeattic-icon.webp" alt="">
+    <img class="float" style="--x:93%;--y:74%;--d:-4s;--s:1" data-depth="0.8" src="assets/img/bumblewood-icon.webp" alt="">
+    <img class="float" style="--x:2%;--y:9%;--d:-1s;--s:.7" data-depth="1.3" src="assets/img/letterwood-icon.webp" alt="">
+    <img class="float" style="--x:66%;--y:86%;--d:-3s;--s:.75" data-depth="1.5" src="assets/img/honkwood-icon.webp" alt="">
+    <img class="float" style="--x:40%;--y:90%;--d:-5s;--s:.7" data-depth="0.9" src="assets/img/chiselmark-icon.webp" alt="">
+  </div>
+
+  <div class="hero__inner">
+    <p class="eyebrow reveal"><span class="pulse"></span> Independent Android studio</p>
+    <h1 class="hero__title split">Small apps,<br><em>carefully</em> shaped.</h1>
+    <p class="hero__lede reveal" style="--delay:.5s">We make focused Android apps the way a woodworker makes a tool: one job, done well, with nothing you don't need. They work offline, ask for no account and keep your files on your phone.</p>
+    <div class="hero__actions reveal" style="--delay:.65s">
+      <a class="btn btn--primary magnetic" href="#apps"><span>See the apps</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a>
+      <a class="btn btn--ghost magnetic" href="mailto:spokeshaveapps@gmail.com"><span>spokeshaveapps@gmail.com</span></a>
+    </div>
+  </div>
+
+  <div class="terminal reveal" style="--delay:.8s" aria-hidden="true">
+    <div class="terminal__bar"><i></i><i></i><i></i><span>~/workshop</span></div>
+    <pre class="terminal__body"><code id="term"></code><span class="caret"></span></pre>
+  </div>
+
+  <a class="scroll-cue" href="#apps" aria-label="Scroll to apps"><span></span></a>
+</section>
+
+<section class="marquee" aria-label="What every app has in common">
+  <div class="marquee__row" data-speed="1">
+    <div class="marquee__track">
+      <span>Works offline</span><b>✦</b><span>No account needed</span><b>✦</b><span>Your files stay on your phone</span><b>✦</b><span>Pay once, no subscriptions</span><b>✦</b><span>Kids apps with no ads, ever</span><b>✦</b><span>Native Kotlin for Android</span><b>✦</b>
+    </div>
+  </div>
+  <div class="marquee__row marquee__row--alt" data-speed="-1">
+    <div class="marquee__track">
+      <span>English</span><b>·</b><span>हिन्दी</span><b>·</b><span>Español</span><b>·</b><span>Français</span><b>·</b><span>Português</span><b>·</b><span>Bahasa Indonesia</span><b>·</b><span>Tested on real phones and tablets</span><b>·</b>
+    </div>
+  </div>
+</section>
+
+<section class="stats">
+  <div class="stat reveal"><strong data-count="8">0</strong><span>apps built</span></div>
+  <div class="stat reveal" style="--delay:.1s"><strong data-count="66">0</strong><span>retro games in Arcade Attic</span></div>
+  <div class="stat reveal" style="--delay:.2s"><strong data-count="32">0</strong><span>toddler games in Bumblewood</span></div>
+  <div class="stat reveal" style="--delay:.3s"><strong data-count="0" data-suffix="">0</strong><span>sign-ups required</span></div>
+</section>
+
+<section class="apps" id="apps">
+  <div class="section-head">
+    <p class="eyebrow reveal">The catalogue</p>
+    <h2 class="split">Eight apps off the bench.</h2>
+    <p class="section-lede reveal">Practical tools for grown-ups, a pocket arcade, and gentle, ad-free apps for little hands. Tap any card for the details.</p>
+  </div>
+
+  <div class="filters reveal" role="tablist" aria-label="Filter apps">
+    <button class="chip is-active" data-filter="all" role="tab" aria-selected="true">All <sup>8</sup></button>
+    <button class="chip" data-filter="tools" role="tab" aria-selected="false">Tools <sup>2</sup></button>
+    <button class="chip" data-filter="games" role="tab" aria-selected="false">Games <sup>1</sup></button>
+    <button class="chip" data-filter="kids" role="tab" aria-selected="false">For kids <sup>5</sup></button>
+  </div>
+
+  <div class="grid">
+    <article class="card reveal" data-app="whittle" data-cat="tools" style="--c:#2f6bff;--c2:#9db8ff" tabindex="0">
+      <div class="card__glow"></div>
+      <div class="card__top">
+        <img class="card__icon" src="assets/img/whittle-icon.webp" alt="Whittle icon" width="72" height="72" loading="lazy">
+        <span class="status status--live">On Google Play</span>
+      </div>
+      <h3>Whittle</h3>
+      <p class="card__kind">Photo compressor</p>
+      <p>Make any photo fit the exact size a form asks for, like 100 KB, right on your phone. Presets for passport, visa, exam and signature uploads.</p>
+      <ul class="tags"><li>Exact KB</li><li>Crop</li><li>PDF</li></ul>
+      <span class="card__more">Details <i>→</i></span>
+    </article>
+
+    <article class="card reveal" data-app="chiselmark" data-cat="tools" style="--c:#5fd3b5;--c2:#1b3a8f;--delay:.08s" tabindex="0">
+      <div class="card__glow"></div>
+      <div class="card__top">
+        <img class="card__icon" src="assets/img/chiselmark-icon.webp" alt="Chiselmark icon" width="72" height="72" loading="lazy">
+        <span class="status">In testing</span>
+      </div>
+      <h3>Chiselmark</h3>
+      <p class="card__kind">QR &amp; barcode maker and scanner</p>
+      <p>Scan and create 13 kinds of code offline. It checks every link before it opens and strips the tracking tags.</p>
+      <ul class="tags"><li>QR</li><li>UPI</li><li>Labels</li></ul>
+      <span class="card__more">Details <i>→</i></span>
+    </article>
+
+    <article class="card reveal" data-app="arcadeattic" data-cat="games" style="--c:#26e3f2;--c2:#ff4fa0;--delay:.16s" tabindex="0">
+      <div class="card__glow"></div>
+      <div class="card__top">
+        <img class="card__icon" src="assets/img/arcadeattic-icon.webp" alt="Arcade Attic icon" width="72" height="72" loading="lazy">
+        <span class="status">In testing</span>
+      </div>
+      <h3>Arcade Attic</h3>
+      <p class="card__kind">Retro games</p>
+      <p>66 retro arcade, card, board and brain games that play with no signal. Link up to four phones nearby, no internet needed.</p>
+      <ul class="tags"><li>66 games</li><li>Multiplayer</li><li>Daily</li></ul>
+      <span class="card__more">Details <i>→</i></span>
+    </article>
+
+    <article class="card reveal" data-app="humanddrum" data-cat="kids" style="--c:#f6c445;--c2:#e8573b" tabindex="0">
+      <div class="card__glow"></div>
+      <div class="card__top">
+        <img class="card__icon" src="assets/img/humanddrum-icon.webp" alt="Hum &amp; Drum icon" width="72" height="72" loading="lazy">
+        <span class="status">In testing</span>
+      </div>
+      <h3>Hum &amp; Drum</h3>
+      <p class="card__kind">Baby piano &amp; drums · ages 2 to 6</p>
+      <p>A baby piano, drum kit, xylophone, tabla and 13 more toy instruments. Every tap sounds good: there are no wrong notes.</p>
+      <ul class="tags"><li>17 instruments</li><li>No ads</li></ul>
+      <span class="card__more">Details <i>→</i></span>
+    </article>
+
+    <article class="card reveal" data-app="letterwood" data-cat="kids" style="--c:#e2c79b;--c2:#3e7fd6;--delay:.08s" tabindex="0">
+      <div class="card__glow"></div>
+      <div class="card__top">
+        <img class="card__icon" src="assets/img/letterwood-icon.webp" alt="Letterwood icon" width="72" height="72" loading="lazy">
+        <span class="status">In testing</span>
+      </div>
+      <h3>Letterwood</h3>
+      <p class="card__kind">ABC tracing · ages 2 to 7</p>
+      <p>Children trace and write their letters with Gilli the squirrel. Full English, Hindi, Spanish and French alphabets.</p>
+      <ul class="tags"><li>Phonics</li><li>4 alphabets</li><li>No ads</li></ul>
+      <span class="card__more">Details <i>→</i></span>
+    </article>
+
+    <article class="card reveal" data-app="pegwood" data-cat="kids" style="--c:#f2a03d;--c2:#2a9d8f;--delay:.16s" tabindex="0">
+      <div class="card__glow"></div>
+      <div class="card__top">
+        <img class="card__icon" src="assets/img/pegwood-icon.webp" alt="Pegwood icon" width="72" height="72" loading="lazy">
+        <span class="status status--soon">Coming soon</span>
+      </div>
+      <h3>Pegwood</h3>
+      <p class="card__kind">Pretend play town · ages 3 to 9</p>
+      <p>A wooden toy town for peg-doll families: home, park, school, market, hospital, chai stall, railway station and salon.</p>
+      <ul class="tags"><li>8 places</li><li>Doll workshop</li></ul>
+      <span class="card__more">Details <i>→</i></span>
+    </article>
+
+    <article class="card reveal" data-app="bumblewood" data-cat="kids" style="--c:#f7c548;--c2:#7cc26b" tabindex="0">
+      <div class="card__glow"></div>
+      <div class="card__top">
+        <img class="card__icon" src="assets/img/bumblewood-icon.webp" alt="Bumblewood icon" width="72" height="72" loading="lazy">
+        <span class="status status--soon">Coming soon</span>
+      </div>
+      <h3>Bumblewood</h3>
+      <p class="card__kind">Toddler games · ages 2 to 5</p>
+      <p>32 short, calm games with Humu the bee: puzzles, shapes, colours, counting, mazes and painting, all spoken aloud.</p>
+      <ul class="tags"><li>32 games</li><li>Adaptive levels</li></ul>
+      <span class="card__more">Details <i>→</i></span>
+    </article>
+
+    <article class="card reveal" data-app="honkwood" data-cat="kids" style="--c:#f28c28;--c2:#e63946;--delay:.08s" tabindex="0">
+      <div class="card__glow"></div>
+      <div class="card__top">
+        <img class="card__icon" src="assets/img/honkwood-icon.webp" alt="Honkwood icon" width="72" height="72" loading="lazy">
+        <span class="status status--soon">Coming soon</span>
+      </div>
+      <h3>Honkwood</h3>
+      <p class="card__kind">Car games · ages 2 to 6</p>
+      <p>Paint, drive and wash 26 wooden vehicles across six worlds, from the City to the Moon. Golu the goose honks back.</p>
+      <ul class="tags"><li>26 vehicles</li><li>32 jobs</li></ul>
+      <span class="card__more">Details <i>→</i></span>
+    </article>
+  </div>
+</section>
+
+<section class="bench" id="bench" aria-label="Screenshots">
+  <div class="bench__sticky">
+    <div class="bench__head">
+      <p class="eyebrow">On the bench</p>
+      <h2>Real screens,<br><em>real devices.</em></h2>
+      <p class="section-lede">Every screen here is from a build we tested on actual phones and tablets.</p>
+      <div class="bench__meter"><span></span></div>
+    </div>
+    <div class="bench__track">
+      <figure class="phone"><img src="assets/img/whittle-2.webp" alt="Whittle fitting a photo under a size limit" loading="lazy"><figcaption>Whittle</figcaption></figure>
+      <figure class="phone"><img src="assets/img/chiselmark-2.webp" alt="Chiselmark checking a link before opening it" loading="lazy"><figcaption>Chiselmark</figcaption></figure>
+      <figure class="phone"><img src="assets/img/arcadeattic-1.webp" alt="Arcade Attic game hub" loading="lazy"><figcaption>Arcade Attic</figcaption></figure>
+      <figure class="tablet"><img src="assets/img/pegwood-1.webp" alt="Pegwood park scene" loading="lazy"><figcaption>Pegwood</figcaption></figure>
+      <figure class="phone"><img src="assets/img/whittle-3.webp" alt="Whittle before and after comparison" loading="lazy"><figcaption>Whittle</figcaption></figure>
+      <figure class="tablet"><img src="assets/img/humanddrum-1.webp" alt="Hum and Drum rainbow xylophone" loading="lazy"><figcaption>Hum &amp; Drum</figcaption></figure>
+      <figure class="phone"><img src="assets/img/arcadeattic-3.webp" alt="Arcade Attic chess against the computer" loading="lazy"><figcaption>Arcade Attic</figcaption></figure>
+      <figure class="tablet"><img src="assets/img/bumblewood-1.webp" alt="Bumblewood bee maze" loading="lazy"><figcaption>Bumblewood</figcaption></figure>
+      <figure class="phone"><img src="assets/img/chiselmark-1.webp" alt="Chiselmark QR code designer" loading="lazy"><figcaption>Chiselmark</figcaption></figure>
+      <figure class="tablet"><img src="assets/img/letterwood-1.webp" alt="Letterwood letter train game" loading="lazy"><figcaption>Letterwood</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="craft" id="craft">
+  <div class="section-head">
+    <p class="eyebrow reveal">How we build</p>
+    <h2 class="split">Four rules we don't bend.</h2>
+  </div>
+  <div class="rules">
+    <div class="rule reveal">
+      <svg class="draw" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 30c6-10 30-10 36 0"/><path d="M12 36c4-5 20-5 24 0"/><circle cx="24" cy="40" r="2"/><path d="M8 8l32 32"/></svg>
+      <h3>Offline first</h3>
+      <p>The core of every app works without a connection: on a flight, on the train, or wherever the signal drops.</p>
+    </div>
+    <div class="rule reveal" style="--delay:.1s">
+      <svg class="draw" viewBox="0 0 48 48" aria-hidden="true"><rect x="10" y="20" width="28" height="20" rx="4"/><path d="M16 20v-6a8 8 0 0 1 16 0v6"/><circle cx="24" cy="30" r="3"/></svg>
+      <h3>Your stuff stays yours</h3>
+      <p>No account and no sign-in. Photos, scans, recordings and saved games stay on your phone.</p>
+    </div>
+    <div class="rule reveal" style="--delay:.2s">
+      <svg class="draw" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 18h32v20a4 4 0 0 1-4 4H12a4 4 0 0 1-4-4z"/><path d="M8 18l4-10h24l4 10"/><path d="M18 28h12"/></svg>
+      <h3>Pay once</h3>
+      <p>Where there is a Pro version, it's a single purchase. No subscriptions, no coins, and nothing pitched to children.</p>
+    </div>
+    <div class="rule reveal" style="--delay:.3s">
+      <svg class="draw" viewBox="0 0 48 48" aria-hidden="true"><rect x="14" y="4" width="20" height="40" rx="4"/><path d="M21 38h6"/><path d="M19 20l4 4 7-8"/></svg>
+      <h3>Tested on real devices</h3>
+      <p>Every release runs on real phones and tablets in several languages before it ships.</p>
+    </div>
+  </div>
+
+  <ol class="timeline">
+    <li class="reveal"><span class="timeline__n">01</span><div><h4>Sketch</h4><p>Start from one job someone actually needs done, and cut everything else.</p></div></li>
+    <li class="reveal"><span class="timeline__n">02</span><div><h4>Shape</h4><p>Native Kotlin, hand-drawn art, and sound and motion that feel calm, never noisy.</p></div></li>
+    <li class="reveal"><span class="timeline__n">03</span><div><h4>Sand</h4><p>Automated tests, device sweeps, and feedback from closed testers, fixed before launch.</p></div></li>
+    <li class="reveal"><span class="timeline__n">04</span><div><h4>Ship</h4><p>Released on Google Play with a plain-English privacy policy, then kept up to date.</p></div></li>
+  </ol>
+</section>
+
+<section class="contact" id="contact">
+  <svg class="contact__curl" viewBox="0 0 600 200" aria-hidden="true"><path d="M0 150 C 120 150, 240 160, 340 120 C 440 80, 470 20, 410 14 C 350 8, 330 70, 380 84 C 420 94, 440 60, 420 46"/></svg>
+  <p class="eyebrow reveal">Get in touch</p>
+  <h2 class="contact__title split">Found a bug? Have an idea?<br><em>We read every email.</em></h2>
+  <a class="btn btn--big magnetic reveal" href="mailto:spokeshaveapps@gmail.com"><span>spokeshaveapps@gmail.com</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19L19 5M8 5h11v11"/></svg></a>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer__cols">
+    <div>
+      <a class="nav__brand" href="#top"><img src="assets/logo.svg" alt="" width="30" height="30"><span>Spokeshave<em>Apps</em></span></a>
+      <p class="footer__note">Small, private apps that do one job well.</p>
+    </div>
+    <div>
+      <h4>Privacy policies</h4>
+      <ul class="footer__links">
+        <li><a href="whittle/privacy/">Whittle</a></li>
+        <li><a href="chiselmark/privacy/">Chiselmark</a></li>
+        <li><a href="arcadeattic/privacy/">Arcade Attic</a></li>
+        <li><a href="humanddrum/privacy/">Hum &amp; Drum</a></li>
+        <li><a href="letterwood/privacy/">Letterwood</a></li>
+        <li><a href="pegwood/privacy/">Pegwood</a></li>
+        <li><a href="bumblewood/privacy/">Bumblewood</a></li>
+        <li><a href="honkwood/privacy/">Honkwood</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Elsewhere</h4>
+      <ul class="footer__links">
+        <li><a href="https://play.google.com/store/apps/details?id=com.spokeshaveapps.whittle" rel="noopener">Google Play</a></li>
+        <li><a href="https://github.com/spokeshaveapps" rel="noopener">GitHub</a></li>
+        <li><a href="mailto:spokeshaveapps@gmail.com">Email</a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="footer__giant" aria-hidden="true">Spokeshave</p>
+  <p class="footer__legal">© <span id="year">2026</span> Spokeshave Apps. Android is a trademark of Google LLC.</p>
+</footer>
+
+<dialog class="sheet" id="sheet" aria-labelledby="sheet-title">
+  <button class="sheet__close" type="button" aria-label="Close">×</button>
+  <div class="sheet__hero"><img id="sheet-fg" alt=""></div>
+  <div class="sheet__body">
+    <div class="sheet__title"><img id="sheet-icon" alt="" width="64" height="64"><div><h3 id="sheet-title"></h3><p id="sheet-kind"></p></div></div>
+    <p id="sheet-desc" class="sheet__desc"></p>
+    <ul id="sheet-points" class="sheet__points"></ul>
+    <div id="sheet-shots" class="sheet__shots"></div>
+    <div id="sheet-links" class="sheet__links"></div>
+  </div>
+</dialog>
+
+<script src="assets/js/site.js" defer></script>
+</body>
+</html>
